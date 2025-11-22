@@ -7,4 +7,6 @@ Now she’s really giving me space… in the hospital.
 My akka says she is my second mom.
 Correct…
 Mom scolds softly.
-Akka scolds with Dolby Atmos.
+Akka scolds with Dolby Atmos. 
+
+dfdsahfdash
